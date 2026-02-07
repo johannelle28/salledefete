@@ -1,0 +1,193 @@
+/* ================================================
+   DESIGN MODERNE - SALLE DE FÊTE
+   ================================================ */
+
+/* Import de la police 'Poppins' pour un look moderne */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary: #4e73df;
+    --secondary: #858796;
+    --success: #1cc88a;
+    --info: #36b9cc;
+    --warning: #f6c23e;
+    --danger: #e74a3b;
+    --dark: #2e384d;
+    --light: #f8f9fc;
+    --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f2f5;
+    color: #5a5c69;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Navigation --- */
+.navbar {
+    background-color: white !important;
+    box-shadow: 0 .15rem 1.75rem 0 rgba(58,59,69,.15);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--primary) !important;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: #5a5c69 !important;
+    margin-left: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--primary) !important;
+}
+
+/* --- Hero Section (Bannière) --- */
+.hero-section {
+    background: var(--gradient-primary);
+    color: white;
+    padding: 5rem 0;
+    border-radius: 0 0 50px 50px; /* Courbe moderne en bas */
+    margin-bottom: 4rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.hero-title {
+    font-weight: 700;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* --- Cartes (Cards) --- */
+.card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 .15rem 1.75rem 0 rgba(58,59,69,.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%; /* Force la hauteur maximale */
+    background: white;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.175);
+}
+
+.card-body {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column; /* Pour aligner le bouton en bas */
+}
+
+.card-icon-wrapper {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem auto;
+    font-size: 2.5rem;
+}
+
+.bg-light-primary { background-color: rgba(78, 115, 223, 0.1); color: var(--primary); }
+.bg-light-success { background-color: rgba(28, 200, 138, 0.1); color: var(--success); }
+.bg-light-info { background-color: rgba(54, 185, 204, 0.1); color: var(--info); }
+
+.card-title {
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--dark);
+}
+
+.card-text {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--secondary);
+    flex-grow: 1; /* Pousse le bouton vers le bas */
+}
+
+/* --- Boutons --- */
+.btn {
+    border-radius: 50px; /* Boutons arrondis */
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.8rem;
+    width: 100%;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    box-shadow: 0 4px 15px rgba(78, 115, 223, 0.4);
+}
+
+.btn-success {
+    background-color: var(--success);
+    border-color: var(--success);
+    box-shadow: 0 4px 15px rgba(28, 200, 138, 0.4);
+}
+
+.btn-info {
+    background-color: var(--info);
+    border-color: var(--info);
+    color: white;
+    box-shadow: 0 4px 15px rgba(54, 185, 204, 0.4);
+}
+
+/* --- Stats Cards --- */
+.stat-card {
+    background: white;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 .15rem 1.75rem 0 rgba(58,59,69,.15);
+    border-left: 5px solid var(--primary);
+    margin-bottom: 1rem;
+}
+
+.stat-icon {
+    font-size: 2rem;
+    color: #dddfeb;
+    margin-left: auto;
+}
+
+.stat-text h3 {
+    font-weight: 700;
+    margin: 0;
+    color: var(--dark);
+}
+
+.stat-text span {
+    color: var(--primary);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: white;
+    padding: 2rem 0;
+    margin-top: auto;
+    border-top: 1px solid #e3e6f0;
+    text-align: center;
+    color: var(--secondary);
+}
+
+.main-content {
+    flex: 1;
+}
