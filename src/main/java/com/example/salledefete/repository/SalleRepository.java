@@ -1,6 +1,6 @@
 package com.example.salledefete.repository;
 
-import com.example.salledefete.entity.Salle;
+import com.example.salledefete.model.Salle;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

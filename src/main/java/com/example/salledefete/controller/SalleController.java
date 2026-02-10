@@ -1,6 +1,6 @@
 package com.example.salledefete.controller;
 
-import com.example.salledefete.entity.Salle;
+import com.example.salledefete.model.Salle;
 import com.example.salledefete.service.SalleService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;

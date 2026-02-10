@@ -1,6 +1,6 @@
 package com.example.salledefete.service;
 
-import com.example.salledefete.entity.Salle;
+import com.example.salledefete.model.Salle;
 import com.example.salledefete.repository.SalleRepository;
 import org.springframework.stereotype.Service;
 

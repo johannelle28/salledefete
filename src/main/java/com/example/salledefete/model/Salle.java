@@ -1,4 +1,4 @@
-package com.example.salledefete.entity;
+package com.example.salledefete.model;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

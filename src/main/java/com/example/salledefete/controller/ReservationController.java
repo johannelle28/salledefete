@@ -1,6 +1,6 @@
 package com.example.salledefete.controller;
 
-import com.example.salledefete.entity.Reservation;
+import com.example.salledefete.model.Reservation;
 import com.example.salledefete.service.ReservationService;
 import com.example.salledefete.service.SalleService;
 import com.example.salledefete.service.UtilisateurService;

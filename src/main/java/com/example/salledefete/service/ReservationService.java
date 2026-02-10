@@ -1,6 +1,6 @@
 package com.example.salledefete.service;
 
-import com.example.salledefete.entity.Reservation;
+import com.example.salledefete.model.Reservation;
 import com.example.salledefete.repository.ReservationRepository;
 import org.springframework.stereotype.Service;
 
